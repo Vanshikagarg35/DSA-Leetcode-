@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/Vanshikagarg35/DSA/tree/master/0174-dungeon-game) |
 | [0189-rotate-array](https://github.com/Vanshikagarg35/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Vanshikagarg35/DSA/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Vanshikagarg35/DSA/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vanshikagarg35/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/Vanshikagarg35/DSA/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/Vanshikagarg35/DSA/tree/master/0217-contains-duplicate) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Vanshikagarg35/DSA/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Vanshikagarg35/DSA/tree/master/0085-maximal-rectangle) |
 | [0174-dungeon-game](https://github.com/Vanshikagarg35/DSA/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/Vanshikagarg35/DSA/tree/master/0200-number-of-islands) |
 | [0498-diagonal-traverse](https://github.com/Vanshikagarg35/DSA/tree/master/0498-diagonal-traverse) |
 | [0931-minimum-falling-path-sum](https://github.com/Vanshikagarg35/DSA/tree/master/0931-minimum-falling-path-sum) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Vanshikagarg35/DSA/tree/master/1329-sort-the-matrix-diagonally) |
@@ -634,6 +636,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/Vanshikagarg35/DSA/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Vanshikagarg35/DSA/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Vanshikagarg35/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Vanshikagarg35/DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vanshikagarg35/DSA/tree/master/0226-invert-binary-tree) |
 | [0472-concatenated-words](https://github.com/Vanshikagarg35/DSA/tree/master/0472-concatenated-words) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vanshikagarg35/DSA/tree/master/0515-find-largest-value-in-each-tree-row) |
@@ -763,6 +766,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Vanshikagarg35/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Vanshikagarg35/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/Vanshikagarg35/DSA/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/Vanshikagarg35/DSA/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Vanshikagarg35/DSA/tree/master/0226-invert-binary-tree) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Vanshikagarg35/DSA/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Vanshikagarg35/DSA/tree/master/0547-number-of-provinces) |
@@ -808,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Vanshikagarg35/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Vanshikagarg35/DSA/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vanshikagarg35/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
