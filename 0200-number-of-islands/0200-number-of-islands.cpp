@@ -1,28 +1,39 @@
 class Solution {
 public:
     int numIslands(vector<vector<char>>& grid) {
-        int n = grid.size();
-        int m = grid[0].size();
+        int n = grid.size(), m = grid[0].size();
         vector<vector<int>> visited(n, vector<int>(m, 0));
+        queue<pair<int,int>> q;
         int count = 0;
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                if (grid[i][j] == '1' && !visited[i][j]) {
+        for(int i=0; i<n; i++){
+            for(int j=0; j<m; j++){
+                if(grid[i][j]=='1' && !visited[i][j]){
+                    q.push({i, j});
+                    visited[i][j] = 1;
                     count++;
-                    dfs(i, j, grid, visited);
+                    while(!q.empty()){
+                        pair<int,int> p = q.front();
+                        q.pop();
+                        if(p.first+1<n && grid[p.first+1][p.second]=='1' && !visited[p.first+1][p.second]){
+                            q.push({p.first+1, p.second});
+                            visited[p.first+1][p.second] = 1;
+                        }
+                        if(p.second+1<m && grid[p.first][p.second+1]=='1' && !visited[p.first][p.second+1]){
+                            q.push({p.first, p.second+1});
+                            visited[p.first][p.second+1] = 1;
+                        }
+                        if(p.first-1>=0 && grid[p.first-1][p.second]=='1' && !visited[p.first-1][p.second]){
+                            q.push({p.first-1, p.second});
+                            visited[p.first-1][p.second] = 1;
+                        }
+                        if(p.second-1>=0 && grid[p.first][p.second-1]=='1' && !visited[p.first][p.second-1]){
+                            q.push({p.first, p.second-1});
+                            visited[p.first][p.second-1] = 1;
+                        }
+                    }
                 }
             }
         }
         return count;
-    }
-
-    void dfs(int i, int j, vector<vector<char>>& grid, vector<vector<int>>& visited) {
-        if (i < 0 || i >= grid.size() || j < 0 || j >= grid[0].size()) return;
-        if (grid[i][j] == '0' || visited[i][j]) return;
-        visited[i][j] = 1;
-        dfs(i, j + 1, grid, visited);
-        dfs(i + 1, j, grid, visited);
-        dfs(i, j - 1, grid, visited);
-        dfs(i - 1, j, grid, visited);
     }
 };
