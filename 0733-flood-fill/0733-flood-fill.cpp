@@ -1,30 +1,36 @@
 class Solution {
 public:
     vector<vector<int>> floodFill(vector<vector<int>>& image, int sr, int sc, int color) {
-        int node = image[sr][sc];
-        if (node == color) return image;
-        for (int i = 0; i < image.size(); i++) {
-            for (int j = 0; j < image[i].size(); j++) {
-                if (i == sr && j == sc) {
+        queue<pair<int,int>> q;
+        int rang = image[sr][sc];
+        for(int i=0; i<image.size(); i++){
+            for(int j=0; j<image[i].size(); j++){
+                if(i==sr && j==sc && image[i][j]!=color){
                     image[i][j] = color;
-                    dfs(node, image, color, i + 1, j);
-                    dfs(node, image, color, i, j + 1);
-                    dfs(node, image, color, i - 1, j);
-                    dfs(node, image, color, i, j - 1);
-                    return image;
+                    q.push({i, j});
                 }
             }
         }
+        while(!q.empty()){
+            pair<int,int> p = q.front();
+            q.pop();
+            if(p.first+1<image.size() && image[p.first+1][p.second]==rang){
+                image[p.first+1][p.second] = color;
+                q.push({p.first+1, p.second});
+            }
+            if(p.second+1<image[0].size() && image[p.first][p.second+1]==rang){
+                image[p.first][p.second+1] = color;
+                q.push({p.first, p.second+1});
+            }
+            if(p.first-1>=0 && image[p.first-1][p.second]==rang){
+                image[p.first-1][p.second] = color;
+                q.push({p.first-1, p.second});
+            }
+            if(p.second-1>=0 && image[p.first][p.second-1]==rang){
+                image[p.first][p.second-1] = color;
+                q.push({p.first, p.second-1});
+            }
+        }
         return image;
-    }
-
-    void dfs(int node, vector<vector<int>>& image, int color, int i, int j) {
-        if (i < 0 || i >= image.size() || j < 0 || j >= image[0].size()) return;
-        if (image[i][j] != node) return;
-        image[i][j] = color;
-        dfs(node, image, color, i + 1, j);
-        dfs(node, image, color, i, j + 1);
-        dfs(node, image, color, i - 1, j);
-        dfs(node, image, color, i, j - 1);
     }
 };
