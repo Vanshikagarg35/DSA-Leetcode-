@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Vanshikagarg35/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Vanshikagarg35/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1018-largest-perimeter-triangle](https://github.com/Vanshikagarg35/DSA/tree/master/1018-largest-perimeter-triangle) |
+| [1020-number-of-enclaves](https://github.com/Vanshikagarg35/DSA/tree/master/1020-number-of-enclaves) |
 | [1027-sum-of-even-numbers-after-queries](https://github.com/Vanshikagarg35/DSA/tree/master/1027-sum-of-even-numbers-after-queries) |
 | [1048-longest-string-chain](https://github.com/Vanshikagarg35/DSA/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Vanshikagarg35/DSA/tree/master/1248-count-number-of-nice-subarrays) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/Vanshikagarg35/DSA/tree/master/0498-diagonal-traverse) |
 | [0733-flood-fill](https://github.com/Vanshikagarg35/DSA/tree/master/0733-flood-fill) |
 | [0931-minimum-falling-path-sum](https://github.com/Vanshikagarg35/DSA/tree/master/0931-minimum-falling-path-sum) |
+| [1020-number-of-enclaves](https://github.com/Vanshikagarg35/DSA/tree/master/1020-number-of-enclaves) |
 | [1329-sort-the-matrix-diagonally](https://github.com/Vanshikagarg35/DSA/tree/master/1329-sort-the-matrix-diagonally) |
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/Vanshikagarg35/DSA/tree/master/1594-maximum-non-negative-product-in-a-matrix) |
 | [1677-matrix-diagonal-sum](https://github.com/Vanshikagarg35/DSA/tree/master/1677-matrix-diagonal-sum) |
@@ -646,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Vanshikagarg35/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Vanshikagarg35/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Vanshikagarg35/DSA/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/Vanshikagarg35/DSA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vanshikagarg35/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Prefix Sum
 |  |
@@ -775,6 +778,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Vanshikagarg35/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Vanshikagarg35/DSA/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Vanshikagarg35/DSA/tree/master/0841-keys-and-rooms) |
+| [1020-number-of-enclaves](https://github.com/Vanshikagarg35/DSA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vanshikagarg35/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -818,6 +822,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Vanshikagarg35/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Vanshikagarg35/DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Vanshikagarg35/DSA/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Vanshikagarg35/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
