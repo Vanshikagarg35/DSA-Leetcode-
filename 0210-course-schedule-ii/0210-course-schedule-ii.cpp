@@ -1,6 +1,6 @@
 class Solution {
 public:
-    vector<int> findOrder(int numCourses, vector<vector<int>>& prerequisites) {
+    vector<int>findOrder(int numCourses, vector<vector<int>>& prerequisites) {
         vector<vector<int>> adj(numCourses);
         vector<int> indeg(numCourses, 0);
         for(int i=0; i<prerequisites.size(); i++){
